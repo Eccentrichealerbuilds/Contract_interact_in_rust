@@ -11,7 +11,7 @@ sol!{
 		function GAME_ROLE() external view returns(bytes32);
 	}
 }
-
+ 
 #[tokio::main]
 pub async fn contract_read()-> eyre::Result<(), Box< dyn Error>>{
 	let address_me = address!("0x5EE15251C47e60769F2E63605d4323ba54c07983") ;
